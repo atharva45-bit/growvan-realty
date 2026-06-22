@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growvan Realty — Luxury Real Estate & Estates</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover exquisite penthouses, modern villas, and luxury estates. Growvan Realty offers white-glove real estate services for the extraordinary.">
+  <meta name="keywords" content="luxury real estate, growvan realty, penthouses, modern villa, premium homes">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- 1. INTRO VIDEO OVERLAY -->
+  <div id="intro-overlay" class="intro-overlay">
+    <video id="intro-video" class="intro-video" autoplay muted playsinline>
+      <source src="https://ironboard-curriculum-content.s3.amazonaws.com/front-end/lab-assets/real-estate.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+    <div class="video-overlay-gradient"></div>
+    
+    <!-- Intro Typography -->
+    <div class="intro-tagline-container">
+      <p class="intro-subtitle">GROWVAN REALTY PRESENTS</p>
+      <h1 class="intro-title">A New Standard of Living</h1>
+    </div>
+
+    <!-- Controls -->
+    <div class="intro-controls">
+      <button id="skip-btn" class="skip-btn" aria-label="Skip Intro">
+        <span>SKIP INTRO</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- 2. LOGO REVEAL OVERLAY -->
+  <div id="logo-overlay" class="logo-overlay hidden">
+    <div class="logo-reveal-box">
+      <img id="reveal-logo-img" class="reveal-logo-img" src="assets/logo_transparent.png" alt="Growvan Realty Logo">
+      <div class="logo-glow"></div>
+    </div>
+  </div>
+
+  <!-- 3. MAIN WEB SITE CONTENT -->
+  <div id="main-content" class="main-content hidden">
+    
+    <!-- Header Navigation -->
+    <header class="site-header">
+      <div class="header-container">
+        <a href="#" class="logo-link" id="nav-logo">
+          <img src="assets/logo_transparent.png" alt="Growvan Logo" class="nav-logo-img">
+        </a>
+        
+        <nav class="nav-menu" aria-label="Main Navigation">
+          <ul>
+            <li><a href="#listings" class="nav-item active">Listings</a></li>
+            <li><a href="#services" class="nav-item">Services</a></li>
+            <li><a href="#about" class="nav-item">About Us</a></li>
+            <li><a href="#contact" class="nav-item">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-gold-outline header-cta-btn">Book Consultation</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero-section">
+      <div class="hero-container">
+        
+        <!-- Left Side Copy & Search -->
+        <div class="hero-text-content">
+          <span class="editorial-badge">Luxurious Living Redefined</span>
+          <h2 class="hero-headline">Where Architecture Meets Aspiration</h2>
+          <p class="hero-description">
+            Growvan Realty represents the pinnacle of residential real estate. Our curated collection of ultra-luxury estates offers a living experience crafted for the extraordinary.
+          </p>
+
+          <!-- Search Filter Panel -->
+          <div class="filter-panel">
+            <div class="filter-tabs">
+              <button class="tab-btn active" data-tab="buy">Buy</button>
+              <button class="tab-btn" data-tab="rent">Rent</button>
+              <button class="tab-btn" data-tab="sell">Sell</button>
+            </div>
+            
+            <div class="filter-fields">
+              <div class="filter-group">
+                <label for="location-select">Location</label>
+                <select id="location-select">
+                  <option value="manhattan">Manhattan, NY</option>
+                  <option value="beverly-hills">Beverly Hills, CA</option>
+                  <option value="miami">Miami, FL</option>
+                  <option value="london">London, UK</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label for="type-select">Property Type</label>
+                <select id="type-select">
+                  <option value="penthouse">Sky Penthouse</option>
+                  <option value="villa">Modern Villa</option>
+                  <option value="estate">Private Estate</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label for="price-select">Price Range</label>
+                <select id="price-select">
+                  <option value="low">$2M – $5M</option>
+                  <option value="mid">$5M – $10M</option>
+                  <option value="high">$10M+</option>
+                </select>
+              </div>
+              <button class="search-submit-btn" aria-label="Search properties">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats Grid -->
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-number">$4.2B+</span>
+              <span class="stat-label">Sales Volume</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">1,200+</span>
+              <span class="stat-label">Properties Sold</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">99.8%</span>
+              <span class="stat-label">Satisfaction Rate</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Side Showcase Slider -->
+        <div class="hero-showcase">
+          <div class="slider-wrapper">
+            <div class="slides-container">
+              <!-- Slide 1 -->
+              <div class="slide active" data-index="0">
+                <img id="showcase-img-0" src="assets/penthouse_living_room.png" alt="The Sky Penthouse Manhattan" class="slide-img">
+                <div class="slide-card">
+                  <div class="slide-card-details">
+                    <h3>The Sky Penthouse</h3>
+                    <p>Manhattan, New York</p>
+                  </div>
+                  <div class="slide-card-price">$12,450,000</div>
+                </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="slide" data-index="1">
+                <img id="showcase-img-1" src="assets/modern_villa.png" alt="Villa Vista Beverly Hills" class="slide-img">
+                <div class="slide-card">
+                  <div class="slide-card-details">
+                    <h3>Villa Vista</h3>
+                    <p>Beverly Hills, California</p>
+                  </div>
+                  <div class="slide-card-price">$24,900,000</div>
+                </div>
+              </div>
+              <!-- Slide 3 -->
+              <div class="slide" data-index="2">
+                <img id="showcase-img-2" src="assets/luxury_bedroom.png" alt="The Glass Pavilion Miami" class="slide-img">
+                <div class="slide-card">
+                  <div class="slide-card-details">
+                    <h3>The Glass Pavilion</h3>
+                    <p>Miami, Florida</p>
+                  </div>
+                  <div class="slide-card-price">$18,200,000</div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Slider Navigation -->
+            <div class="slider-controls">
+              <button class="slider-arrow prev" aria-label="Previous Slide">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <div class="slider-indicators">
+                <span class="indicator active" data-index="0"></span>
+                <span class="indicator" data-index="1"></span>
+                <span class="indicator" data-index="2"></span>
+              </div>
+              <button class="slider-arrow next" aria-label="Next Slide">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Secondary Features Fold -->
+    <section class="features-section" id="services">
+      <div class="section-container">
+        <h3 class="section-title">Bespoke Real Estate Services</h3>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h4>Curated Portfolios</h4>
+            <p>We hand-select each listing, ensuring it meets our exacting standards for architectural integrity and superior finishes.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h4>White-Glove Brokerage</h4>
+            <p>Our realtors provide dedicated, end-to-end advisory, protecting your privacy and optimizing transactions.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h4>Global Connections</h4>
+            <p>Gain access to private, off-market properties and exclusive estates across premier international markets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <img src="assets/logo_transparent.png" alt="Growvan Footer Logo" class="footer-logo">
+          <p>The global authority in luxury real estate, matching extraordinary properties with extraordinary lives.</p>
+        </div>
+        <div class="footer-contact">
+          <h5>Connect With Us</h5>
+          <p>Inquiries: private@growvanrealty.com</p>
+          <p>Call Us: +1 (800) 555-GROW</p>
+          <p>Office: 450 Park Avenue, New York, NY</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Growvan Realty. All rights reserved. Code designed for premium aesthetic experience.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="main.js"></script>
+</body>
+</html>
